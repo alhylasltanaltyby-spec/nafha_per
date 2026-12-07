@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نفحة للعطور | الصفحة الرئيسية</title>
+
+  <!-- استيراد خطين متناسقين من Google Fonts: Amiri للعناوين و Tajawal للنصوص -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيق الموحد -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شريط التنقل مع الشعار والروابط بين الصفحات -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">ن</span>
+        <span class="logo-text">نفحة <span>للعطور</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">الرئيسية</a></li>
+        <li><a href="#collection">تشكيلة العطور</a></li>
+        <li><a href="#story">عن نفحة</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">تسجيل الدخول</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">إنشاء حساب</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- الهيدر الرئيسي (Header) -->
+  <header class="hero">
+    <div class="container">
+      <span class="hero-badge">دار العطور الشرقية والعود الفاخر</span>
+      <h1>عبق الأصالة في كل <span>نفحة</span></h1>
+      <p>
+        اكتشف تشكيلة مختارة بعناية من أفخر العطور الشرقية، العود الملكي، والمسك الطبيعي
+        المصممة لترافق أجمل لحظاتك وتمنحك حضوراً لا يُنسى.
+      </p>
+      <div class="hero-buttons">
+        <a href="#collection" class="btn btn-primary">تصفح التشكيلة</a>
+        <a href="signup.html" class="btn btn-outline">انضم لنادي نفحة</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- المحتوى الرئيسي المنظم بأقسام فيها نصوص وصور -->
+  <main>
+
+    <!-- القسم الأول: تشكيلة العطور الأكثر مبيعاً -->
+    <section id="collection" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">الأكثر مبيعاً</span>
+          <h2>تشكيلة نفحة المختارة</h2>
+          <p>مجموعة فاخرة تمزج بين فخامة العود الشرقي ونعومة العنبر وورد الطائف الأصيل.</p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <img src="images/oud-royal.jpg" alt="عطر عود ملكي" class="product-image">
+            <div class="product-body">
+              <span class="product-category">عطور شرقية</span>
+              <h3>عود ملكي</h3>
+              <p>مزيج فاخر من دهن العود الكمبودي المعتّق مع لمسات دافئة من الزعفران وخشب الصندل.</p>
+              <div class="product-footer">
+                <span class="price">320 ر.س</span>
+                <a href="login.html" class="btn btn-dark btn-sm">اطلب الآن</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/amber-musk.jpg" alt="عطر عنبر ومسك" class="product-image">
+            <div class="product-body">
+              <span class="product-category">عطور دافئة</span>
+              <h3>عنبر ومسك</h3>
+              <p>توليفة متناغمة من العنبر الذهبي والمسك الأبيض النقي تمنحك فوحاناً ناعماً يدوم طويلاً.</p>
+              <div class="product-footer">
+                <span class="price">260 ر.س</span>
+                <a href="login.html" class="btn btn-dark btn-sm">اطلب الآن</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img src="images/rose-taif.jpg" alt="عطر ورد الطائف" class="product-image">
+            <div class="product-body">
+              <span class="product-category">عطور زهرية</span>
+              <h3>ورد الطائف</h3>
+              <p>نفحات ناعمة من قطف ورد الطائف الفاخر ممزوجة بالبرغموت ولمسة خفيفة من الفانيلا.</p>
+              <div class="product-footer">
+                <span class="price">290 ر.س</span>
+                <a href="login.html" class="btn btn-dark btn-sm">اطلب الآن</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثاني: عالم البخور والعود (صورة ونص) -->
+    <section id="story" class="section story-section">
+      <div class="container story-grid">
+        <div class="story-image">
+          <img src="images/bukhoor-set.jpg" alt="مبخرة فاخرة وخشب العود من نفحة">
+        </div>
+        <div class="story-content">
+          <span class="section-tag">حكاية نفحة</span>
+          <h2>أصالة البخور والعود بلمسة عصرية</h2>
+          <p>
+            في «نفحة للعطور» نختار أجود أنواع العود الطبيعي والزيوت العطرية النقية لنقدم لك
+            تجربة عطرية راقية تعكس كرم الضيافة العربية وفخامة التفاصيل.
+          </p>
+          <ul class="story-list">
+            <li>زيوت عطرية طبيعية عالية التركيز والثبات</li>
+            <li>مجموعات بخور ومباخر مثالية للإهداء والمناسبات</li>
+            <li>تغليف فاخر ومجاني لجميع الطلبات</li>
+          </ul>
+          <a href="signup.html" class="btn btn-primary">أنشئ حسابك واحصل على خصم 15%</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- القسم الثالث: مميزات متجر نفحة -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">لماذا نفحة؟</span>
+          <h2>تجربة تسوق استثنائية</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">✦</div>
+            <h3>مكونات أصلية</h3>
+            <p>نعتمد على خلاصات طبيعية مستوردة ومختبرة لضمان أعلى جودة وثبات.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">★</div>
+            <h3>تغليف للهدايا</h3>
+            <p>تصميم علب فاخرة بألوان نفحة الذهبية جاهزة لتقديمها لمن تحب.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">◈</div>
+            <h3>توصيل سريع</h3>
+            <p>شحن آمن وسريع لجميع مناطق المملكة مع إمكانية متابعة الطلب من حسابك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- الفوتر بمعلومات التواصل وحقوق الموقع -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>نفحة للعطور</h3>
+          <p>متجر متخصص في العطور الشرقية والعود والبخور الفاخر، يجمع بين عبق التراث وأناقة الحاضر.</p>
+        </div>
+
+        <div>
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="index.html">الصفحة الرئيسية</a></li>
+            <li><a href="login.html">تسجيل الدخول</a></li>
+            <li><a href="signup.html">إنشاء حساب جديد</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>معلومات التواصل</h3>
+          <ul>
+            <li>البريد الإلكتروني: info@nafha-perfumes.sa</li>
+            <li>الهاتف: 920012345</li>
+            <li>الموقع: الجوف - المملكة العربية السعودية</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 نفحة للعطور - جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

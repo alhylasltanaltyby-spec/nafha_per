@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنشاء حساب | نفحة للعطور</title>
+
+  <!-- الخطوط الموحدة للموقع -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيق الموحد -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شريط التنقل الموحد -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">ن</span>
+        <span class="logo-text">نفحة <span>للعطور</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="index.html#collection">تشكيلة العطور</a></li>
+        <li><a href="index.html#story">عن نفحة</a></li>
+        <li><a href="index.html#contact">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">تسجيل الدخول</a>
+        <a href="signup.html" class="btn btn-primary btn-sm">إنشاء حساب</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- نموذج إنشاء حساب بتنسيق مطابق تماماً لصفحة تسجيل الدخول -->
+  <main class="auth-section">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>إنشاء حساب جديد</h1>
+        <p>انضم إلى نادي نفحة واستمتع بأفخر العطور والعروض</p>
+      </div>
+
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="fullname">الاسم الكامل</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="أدخل اسمك الكامل"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">البريد الإلكتروني</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">كلمة المرور</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="أدخل كلمة مرور قوية"
+            minlength="6"
+            required
+          >
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">إنشاء الحساب</button>
+      </form>
+
+      <div class="auth-footer">
+        لديك حساب بالفعل؟ <a href="login.html">سجّل الدخول الآن</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- الفوتر الموحد -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>© 2026 نفحة للعطور - جميع الحقوق محفوظة | للتواصل: info@nafha-perfumes.sa</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
+
